@@ -1,0 +1,99 @@
+{
+  "prioritized_parcels": [
+    {
+      "id": "P05",
+      "destination": "SportsComplex",
+      "priority": 5,
+      "deadline": 1,
+      "weight": 7,
+      "value": 150
+    },
+    {
+      "id": "P01",
+      "destination": "Library",
+      "priority": 5,
+      "deadline": 2,
+      "weight": 4,
+      "value": 90
+    },
+    {
+      "id": "P03",
+      "destination": "AdminBlock",
+      "priority": 4,
+      "deadline": 3,
+      "weight": 5,
+      "value": 100
+    },
+    {
+      "id": "P07",
+      "destination": "MainGate",
+      "priority": 4,
+      "deadline": 4,
+      "weight": 4,
+      "value": 80
+    },
+    {
+      "id": "P02",
+      "destination": "Hostel",
+      "priority": 3,
+      "deadline": 5,
+      "weight": 6,
+      "value": 110
+    },
+    {
+      "id": "P04",
+      "destination": "Cafeteria",
+      "priority": 2,
+      "deadline": 8,
+      "weight": 3,
+      "value": 55
+    },
+    {
+      "id": "P06",
+      "destination": "Auditorium",
+      "priority": 1,
+      "deadline": 9,
+      "weight": 2,
+      "value": 35
+    }
+  ],
+  "selected_parcels": [
+    {
+      "id": "P05",
+      "destination": "SportsComplex",
+      "priority": 5,
+      "deadline": 1,
+      "weight": 7,
+      "value": 150
+    },
+    {
+      "id": "P01",
+      "destination": "Library",
+      "priority": 5,
+      "deadline": 2,
+      "weight": 4,
+      "value": 90
+    },
+    {
+      "id": "P07",
+      "destination": "MainGate",
+      "priority": 4,
+      "deadline": 4,
+      "weight": 4,
+      "value": 80
+    }
+  ],
+  "packing": {
+    "capacity": 15,
+    "total_weight": 15,
+    "total_value": 320
+  },
+  "route": [
+    "Depot",
+    "Library",
+    "MainGate",
+    "SportsComplex",
+    "Depot"
+  ],
+  "route_distance": 27
+}

@@ -1,0 +1,75 @@
+{
+  "depot": "Depot",
+  "nodes": [
+    "Depot",
+    "Library",
+    "Hostel",
+    "AdminBlock",
+    "Cafeteria",
+    "SportsComplex",
+    "Auditorium",
+    "MainGate"
+  ],
+  "edges": [
+    {
+      "from": "Depot",
+      "to": "Library",
+      "distance": 4
+    },
+    {
+      "from": "Depot",
+      "to": "Hostel",
+      "distance": 6
+    },
+    {
+      "from": "Depot",
+      "to": "AdminBlock",
+      "distance": 5
+    },
+    {
+      "from": "Library",
+      "to": "Cafeteria",
+      "distance": 3
+    },
+    {
+      "from": "Library",
+      "to": "SportsComplex",
+      "distance": 7
+    },
+    {
+      "from": "Hostel",
+      "to": "Cafeteria",
+      "distance": 2
+    },
+    {
+      "from": "Hostel",
+      "to": "Auditorium",
+      "distance": 5
+    },
+    {
+      "from": "AdminBlock",
+      "to": "SportsComplex",
+      "distance": 4
+    },
+    {
+      "from": "AdminBlock",
+      "to": "MainGate",
+      "distance": 3
+    },
+    {
+      "from": "Cafeteria",
+      "to": "MainGate",
+      "distance": 4
+    },
+    {
+      "from": "SportsComplex",
+      "to": "Auditorium",
+      "distance": 3
+    },
+    {
+      "from": "Auditorium",
+      "to": "MainGate",
+      "distance": 6
+    }
+  ]
+}

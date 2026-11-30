@@ -1,0 +1,8 @@
+id,destination,priority,deadline,weight,value
+P01,Library,5,2,4,90
+P02,Hostel,3,5,6,110
+P03,AdminBlock,4,3,5,100
+P04,Cafeteria,2,8,3,55
+P05,SportsComplex,5,1,7,150
+P06,Auditorium,1,9,2,35
+P07,MainGate,4,4,4,80
